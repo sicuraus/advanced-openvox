@@ -1,0 +1,69 @@
+site_name: Advanced OpenVox
+site_description: Advanced module development and testing with OpenVox
+# TODO: update these once the repo is re-homed to voxpupuli/OpenVoxProject
+site_url: https://sicuraus.github.io/advanced-openvox/
+repo_url: https://github.com/sicuraus/advanced-openvox
+repo_name: sicuraus/advanced-openvox
+edit_uri: edit/main/docs/
+copyright: >
+  Copyright 2018 Onyx Point, Inc. — Copyright 2026 Sicura, Inc.
+  Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.indexes
+    - content.code.copy
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Module Development Tooling: tooling.md
+  - Encrypting Hiera Data: data.md
+  - Templates: templates.md
+  - Functions: functions.md
+  - Module Development: module-development.md
+  - Testing: testing.md
+  - Hands-On Exercise: hands-on.md
+  - Where to Go Next: next-steps.md
